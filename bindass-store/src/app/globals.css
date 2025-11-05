@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1f2933;
+  --accent: #ff4c29;
+  --muted: #f8fafc;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-muted: var(--muted);
+  --color-card: #ffffff;
+  --shadow-soft: 0 20px 45px rgba(15, 23, 42, 0.08);
+  --font-sans: var(--font-inter);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
+}
+
+.glass-card {
+  @apply rounded-3xl bg-white p-6 shadow-[0_25px_45px_rgba(15,23,42,0.08)];
+}
+
+.accent-gradient {
+  background: linear-gradient(135deg, #ff4c29 0%, #ff784d 100%);
+}
